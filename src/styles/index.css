@@ -9,3 +9,33 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.body{
+    margin-top:100px;
+}
+
+.todo-container{
+    padding:0;
+}
+ul li{
+   list-style-type: none; /*Remove default bullet points */
+   padding: 15px;
+   border: 3px solid;
+}
+h1{
+    text-align:center;
+    color:hotpink
+}
+h2{
+    margin: 25px;
+    
+}
+.input{
+    border:none;
+    outline:none;
+    width:100%;
+
+}
+.todo-container{
+    width: 50%;
+    margin: 0 auto;
+}
